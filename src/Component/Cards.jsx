@@ -5,10 +5,12 @@ const Cards = (data) => {
     <div className="w-80  bg-gray-100 rounded ">
       <div className="flex justify-between items-center p-2 border-b-gray-200 border-b-2">
         {data.avail ? (
-  <h1 className="bg-green-700 text-white p-1 rounded">Available</h1>
-) : (
-  <h1 className="bg-white "></h1>
-)}
+          <h1 className="bg-green-700 text-white p-1 rounded-xl hover:bg-green-900 hover:rounded transition-colors duration-300">
+            Available
+          </h1>
+        ) : (
+          <h1 className="bg-white "></h1>
+        )}
         <h2 className="text-xl font-medium text-gray-400">{data.workHour}</h2>
       </div>
       <div className="flex justify-center p-2 overflow-hidden">
@@ -32,13 +34,13 @@ const Cards = (data) => {
         {data.skills.map((skills, i) => (
           <span
             key={i}
-            className="bg-gray-200 text-gray-700 text-[0.7em] font-medium   px-2 py-3 rounded "
+            className="bg-gray-200 text-gray-700 text-[0.76em] font-bold  font-[arr] px-2 py-3 rounded hover:bg-gray-300 hover:text-red-700 duration-300 transition-all "
           >
             {skills}
           </span>
         ))}
-        <p className="bg-blue-500 p-2 text-center text-white rounded-full w-10 h-10 font-[number] font-bold">
-          {Math.floor(Math.random() * 50)}+
+        <p className="bg-blue-500 p-2 text-center text-white rounded-full w-10 h-10 font-[text] font-bold tracking-[0.1em]  ">
+          {Math.floor(1+(Math.random() * 5))}+
         </p>
       </div>
       <p className="text-center text-xl p-1 font-bold text-gray-500 font-[text]">

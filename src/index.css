@@ -1,20 +1,24 @@
 @import "tailwindcss";
- @font-face {
-  font-family:text ;
-  src: url('../fonts/BC_Novatica_CYR_Regular.otf');
- }
-  @font-face {
-  font-family:name;
-  src: url('../fonts/NewRocker-Regular.ttf');
- }
-  @font-face {
-  font-family:occu;
-  src: url('../fonts/SuperchargeStraightCondensed-RpVWV.otf');
- }
- @font-face {
-  font-family:number ;
-  src: url('../fonts/CfOneTwoTreesRegular-4LGp.ttf');
- }
+@font-face {
+  font-family: text;
+  src: url("../fonts/BC_Novatica_CYR_Regular.otf");
+}
+@font-face {
+  font-family: name;
+  src: url("../fonts/NewRocker-Regular.ttf");
+}
+@font-face {
+  font-family: occu;
+  src: url("../fonts/SuperchargeStraightCondensed-RpVWV.otf");
+}
+@font-face {
+  font-family: number;
+  src: url("../fonts/CfOneTwoTreesRegular-4LGp.ttf");
+}
+@font-face {
+  font-family: arr;
+  src: url("../fonts/Breakdown\ PG.otf");
+}
 html,
 body {
   height: 100%;
