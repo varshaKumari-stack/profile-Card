@@ -1,0 +1,26 @@
+@import "tailwindcss";
+ @font-face {
+  font-family:text ;
+  src: url('../fonts/BC_Novatica_CYR_Regular.otf');
+ }
+  @font-face {
+  font-family:name;
+  src: url('../fonts/NewRocker-Regular.ttf');
+ }
+  @font-face {
+  font-family:occu;
+  src: url('../fonts/SuperchargeStraightCondensed-RpVWV.otf');
+ }
+ @font-face {
+  font-family:number ;
+  src: url('../fonts/CfOneTwoTreesRegular-4LGp.ttf');
+ }
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: #333;
+}
